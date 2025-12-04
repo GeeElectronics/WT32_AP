@@ -29,7 +29,7 @@
 #define WIFI_NS "wifi_cfg"
 #define LOGIN_NS "login_cfg"
 #define DEFAULT_ADMIN_USER "admin"
-#define DEFAULT_ADMIN_PASS "4711"
+#define DEFAULT_ADMIN_PASS "0000"
 #define DEFAULT_WIFI_SSID "WT32-Bridge"
 #define DEFAULT_WIFI_PASS "bridge123"
 #define DEFAULT_WIFI_CHANNEL 1
