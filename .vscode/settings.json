@@ -1,0 +1,5 @@
+{
+    "idf.port": "/dev/ttyUSB0",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "idf.flashType": "UART"
+}
